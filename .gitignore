@@ -1,0 +1,73 @@
+# .gitignore for FinanceTracker project
+
+# .NET build output
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+*.user
+*.userosscache
+*.suo
+*.vspx
+*.vscode/
+
+# Visual Studio temporary files
+*.log
+*.vs/
+.vscode/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+
+# Rider
+.idea/
+*.sln.iml
+
+# ASP.NET/Microsoft
+*.db
+*.db-shm
+*.db-wal
+
+# Entity Framework Core
+**/Migrations/**/ModelSnapshot.cs
+
+# Node
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite / React
+dist/
+.build/
+.cache/
+*.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Generated files
+*.log
+*.tsbuildinfo
+
+# IDE files
+*.iml
+*.lock
+
+# Specific project files
+frontend/dist/
+frontend/.turbo/
+frontend/.pnp.*
+
+# Ignore local database files
+*.mdf
+*.ldf
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
