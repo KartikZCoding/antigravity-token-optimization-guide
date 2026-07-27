@@ -1,0 +1,45 @@
+# .antigravityignore — Financial Dashboard
+# Prevents Antigravity from indexing these paths
+# Reduces background token usage significantly
+
+# Node / Frontend build artifacts
+node_modules/
+dist/
+build/
+.next/
+frontend/.vite/
+frontend/coverage/
+
+# .NET build artifacts
+**/bin/
+**/obj/
+**/.vs/
+
+# Lock files (large, never need AI context)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+*.lock
+
+# Generated EF Core migrations SQL scripts (agent reads .cs files, not SQL)
+**/Migrations/*.Designer.cs
+
+# Logs
+*.log
+logs/
+
+# Test coverage reports
+coverage/
+TestResults/
+
+# IDE files
+.idea/
+*.user
+*.suo
+
+# Secrets (never index)
+appsettings.Production.json
+appsettings.Staging.json
+.env.production
+.env.local
+secrets.json
