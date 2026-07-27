@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FinancialDashboard.API/FinancialDashboard.API.csproj" />
+  <Project Path="FinancialDashboard.Application/FinancialDashboard.Application.csproj" />
+  <Project Path="FinancialDashboard.Domain/FinancialDashboard.Domain.csproj" />
+  <Project Path="FinancialDashboard.Infrastructure/FinancialDashboard.Infrastructure.csproj" />
+</Solution>
